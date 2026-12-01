@@ -1,9 +1,9 @@
 {
   "schema": "public-voice-pack/v1",
   "product": "MUZZ Public Voice",
-  "id": "auto-europarl-2026-11-27",
+  "id": "auto-europarl-2026-12-01",
   "demo": false,
-  "title": "European Parliament public activity \u00b7 2026-11-27",
+  "title": "European Parliament public activity \u00b7 2026-12-01",
   "country": "EU",
   "door": "elected",
   "subjects": [
@@ -15,100 +15,100 @@
   ],
   "claims": [
     {
-      "text": "European Parliament \u00b7 Trans-European energy infrastructure (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-20720000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Question Time (Commission) Increasing EU ambitions on biodiversity ahead of COP 15",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-07-05-OTH-22270000",
+      "at": "2022-07-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Trans-European energy infrastructure (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21010000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Objection pursuant to Rule 111(3): Amending the Taxonomy Climate Delegated Act and the Taxonomy Disclosures Delegated Act (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-07-05-OTH-22820000",
+      "at": "2022-07-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Guidelines for the 2023 budget \u2013 Section III (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21310000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Addressing food security in developing countries (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-07-05-OTH-24480000",
+      "at": "2022-07-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Guidelines for the 2023 budget \u2013 Section III (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21320000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 The relations of the Russian government and diplomatic network with parties of extremist, populist, anti-European and certain other European political parties in the context of the war (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-07-06-OTH-32640000",
+      "at": "2022-07-06",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Guidelines for the 2023 budget \u2013 Section III (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21440000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Order of business",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060693091",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Guidelines for the 2023 budget \u2013 Section III (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21490000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Amending Regulations on agricultural products as regards market rules and sectoral support measures in the wine sector and for aromatised wine products (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060693115",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Voting time",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21630000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 Composition of political groups",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060693118",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Investigational medicinal products made available in the UK with respect to Northern Ireland, Cyprus, Ireland and Malta (C9-0476/2021 - Pascal Canfin) (Rule 163) (vote)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21690000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 World Cancer Day (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060872300",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Strengthening the application of the principle of equal pay for equal work or work of equal value between men and women (A9-0056/2022 - Samira Rafaela, Kira Marie Peter-Hansen) (vote)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21800000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 World Cancer Day (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060872335",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Strengthening the application of the principle of equal pay for equal work or work of equal value between men and women (A9-0056/2022 - Samira Rafaela, Kira Marie Peter-Hansen) (vote)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2022-04-05-OTH-21830000",
-      "at": "2022-04-05",
+      "text": "European Parliament \u00b7 World Cancer Day (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2026-02-09-OTH-2017060875170",
+      "at": "2026-02-09",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-27",
+      "counter_at": "2026-12-01",
       "screenshot_hash": null
     }
   ],
   "silence": [],
   "auth": {
     "status": "matches_source",
-    "spotlight": "Official EP Open Data speeches feed harvested 2026-11-27 \u2014 primary activity labels for people to check against press lines.",
+    "spotlight": "Official EP Open Data speeches feed harvested 2026-12-01 \u2014 primary activity labels for people to check against press lines.",
     "method": "ai_assisted_primary",
     "explain_ask": "Where a public line touches these EP topics, point to the matching primary record \u2014 or correct the line."
   },
@@ -129,7 +129,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-11-27T19:16:13Z",
+    "at": "2026-12-01T10:21:52Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -137,7 +137,7 @@
     "entry_hash": null,
     "reason": "Lawful auto-harvest of public parliamentary record"
   },
-  "content_hash": "b14f1762e66dc8775d5e40b189997867ac18af77ea7184baf9dcd1c6f3ae51d2",
+  "content_hash": "2d4f3189c190303da6806ff4fe8009142c9ec3ef86d392c6c92c0969c148f4d2",
   "moderation": {
     "auto_checks": [
       {
