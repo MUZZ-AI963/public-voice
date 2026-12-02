@@ -1,9 +1,9 @@
 {
   "schema": "public-voice-pack/v1",
   "product": "MUZZ Public Voice",
-  "id": "auto-europarl-2026-11-24",
+  "id": "auto-europarl-2026-12-02",
   "demo": false,
-  "title": "European Parliament public activity \u00b7 2026-11-24",
+  "title": "European Parliament public activity \u00b7 2026-12-02",
   "country": "EU",
   "door": "elected",
   "subjects": [
@@ -15,100 +15,100 @@
   ],
   "claims": [
     {
-      "text": "European Parliament \u00b7 Quality jobs in a competitive future-oriented social market economy (topical debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32020000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 United response to recent Russian violations of the EU Member States\u2019 airspace and critical infrastructure (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-10-08-OTH-2017041725844",
+      "at": "2025-10-08",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Quality jobs in a competitive future-oriented social market economy (topical debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32070000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 Europe\u2019s automotive future \u2013 reversing the ban on the sale of combustion cars in the EU (topical debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-10-08-OTH-2017041804807",
+      "at": "2025-10-08",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32400000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 EU position on the proposed plan and EU engagement towards a just and lasting peace for Ukraine (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049244941",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32450000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 EU position on the proposed plan and EU engagement towards a just and lasting peace for Ukraine (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049339048",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32560000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 EU position on the proposed plan and EU engagement towards a just and lasting peace for Ukraine (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049339111",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32680000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 EU position on the proposed plan and EU engagement towards a just and lasting peace for Ukraine (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049339127",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32700000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 EU position on the proposed plan and EU engagement towards a just and lasting peace for Ukraine (debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049339129",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32850000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 Collection of statistical information by the European Central Bank (A10-0222/2025 - Aurore Lalucq) (vote)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049427844",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32860000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 The situation of Christian communities and religious minorities in Nigeria and the Middle East, and Europe\u2019s responsibility to protect them and guarantee freedom of conscience (topical debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049427896",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     },
     {
-      "text": "European Parliament \u00b7 Improving the socio-economic situation of farmers and rural areas, ensuring fair incomes, food security as well as a just transition (debate)",
-      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2024-01-17-OTH-32880000",
-      "at": "2024-01-17",
+      "text": "European Parliament \u00b7 The situation of Christian communities and religious minorities in Nigeria and the Middle East, and Europe\u2019s responsibility to protect them and guarantee freedom of conscience (topical debate)",
+      "url": "https://data.europarl.europa.eu/en/search?query=MTG-PL-2025-11-26-OTH-2017049431658",
+      "at": "2025-11-26",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-11-24",
+      "counter_at": "2026-12-02",
       "screenshot_hash": null
     }
   ],
   "silence": [],
   "auth": {
     "status": "matches_source",
-    "spotlight": "Official EP Open Data speeches feed harvested 2026-11-24 \u2014 primary activity labels for people to check against press lines.",
+    "spotlight": "Official EP Open Data speeches feed harvested 2026-12-02 \u2014 primary activity labels for people to check against press lines.",
     "method": "ai_assisted_primary",
     "explain_ask": "Where a public line touches these EP topics, point to the matching primary record \u2014 or correct the line."
   },
@@ -129,7 +129,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-11-24T20:26:27Z",
+    "at": "2026-12-02T07:25:03Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -137,7 +137,7 @@
     "entry_hash": null,
     "reason": "Lawful auto-harvest of public parliamentary record"
   },
-  "content_hash": "ceac2ac3075b3b65faf7d91df2dd0376f3cc1afc01ae52366c39de4c120d9f61",
+  "content_hash": "e3bce7fa5d9ccd611c04c1eb71ca2743f9f078c440e4e55654899e3856a58052",
   "moderation": {
     "auto_checks": [
       {
