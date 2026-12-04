@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T21:19:08Z",
+  "at": "2026-12-04T10:54:17Z",
   "lawful": true,
   "lodged": false,
   "contacted": false,
@@ -101,6 +101,13 @@
   ],
   "hansard_days": [
     {
+      "date": "2026-12-04",
+      "ok": true,
+      "items": 0,
+      "error": null,
+      "source": null
+    },
+    {
       "date": "2026-12-03",
       "ok": true,
       "items": 0,
@@ -136,14 +143,7 @@
       "source": null
     },
     {
-      "date": "2026-11-28",
-      "ok": true,
-      "items": 0,
-      "error": null,
-      "source": null
-    },
-    {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "ok": true,
       "items": 12,
       "error": null,
@@ -151,8 +151,8 @@
     }
   ],
   "published": [
-    "auto-feed-health-20261203-2119",
-    "auto-europarl-2026-12-03"
+    "auto-feed-health-20261204-1054",
+    "auto-europarl-2026-12-04"
   ],
   "index_count": 42,
   "right_places": [
