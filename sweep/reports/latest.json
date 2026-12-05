@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T18:33:59Z",
+  "at": "2026-12-05T03:23:45Z",
   "lawful": true,
   "lodged": false,
   "contacted": false,
@@ -101,6 +101,13 @@
   ],
   "hansard_days": [
     {
+      "date": "2026-12-05",
+      "ok": true,
+      "items": 0,
+      "error": null,
+      "source": null
+    },
+    {
       "date": "2026-12-04",
       "ok": true,
       "items": 0,
@@ -136,23 +143,15 @@
       "source": null
     },
     {
-      "date": "2026-11-29",
-      "ok": true,
+      "date": null,
+      "ok": false,
       "items": 0,
-      "error": null,
-      "source": null
-    },
-    {
-      "date": "2026-12-04",
-      "ok": true,
-      "items": 12,
-      "error": null,
+      "error": "The read operation timed out",
       "source": "europarl"
     }
   ],
   "published": [
-    "auto-feed-health-20261204-1833",
-    "auto-europarl-2026-12-04"
+    "auto-feed-health-20261205-0323"
   ],
   "index_count": 42,
   "right_places": [
