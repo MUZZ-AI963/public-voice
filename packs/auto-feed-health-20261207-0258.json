@@ -1,9 +1,9 @@
 {
   "schema": "public-voice-pack/v1",
   "product": "MUZZ Public Voice",
-  "id": "auto-feed-health-20261201-1021",
+  "id": "auto-feed-health-20261207-0258",
   "demo": false,
-  "title": "Lawful feed health \u00b7 2026-12-01",
+  "title": "Lawful feed health \u00b7 2026-12-07",
   "country": "OTHER",
   "door": "other",
   "subjects": [
@@ -17,7 +17,7 @@
     {
       "text": "Feed nsw-hansard (NSW Parliament Hansard API): up",
       "url": "https://api.parliament.nsw.gov.au/api/hansard/search/bydate?date=2026-11-12",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -26,7 +26,7 @@
     {
       "text": "Feed uk-parliament-api (UK Parliament API): up",
       "url": "https://api.parliament.uk/",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -35,7 +35,7 @@
     {
       "text": "Feed uk-historic-hansard (Historic Hansard JSON): up",
       "url": "https://api.parliament.uk/historic-hansard/api",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -44,7 +44,7 @@
     {
       "text": "Feed twfy (TheyWorkForYou API): up",
       "url": "https://www.theyworkforyou.com/api/docs/",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -53,7 +53,7 @@
     {
       "text": "Feed europarl-opendata (European Parliament Open Data API v2): up",
       "url": "https://data.europarl.europa.eu/api/v2",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -62,7 +62,7 @@
     {
       "text": "Feed everypolitician (EveryPolitician Popolo): up",
       "url": "https://raw.githubusercontent.com/everypolitician/everypolitician-data/master/countries.json",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -71,7 +71,7 @@
     {
       "text": "Feed au-oaic-foi (OAIC FOI rights): down",
       "url": "https://www.oaic.gov.au/",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -80,7 +80,7 @@
     {
       "text": "Feed au-ombudsman (Commonwealth Ombudsman complaints): down",
       "url": "https://www.ombudsman.gov.au/",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -89,7 +89,7 @@
     {
       "text": "Feed us-foia (FOIA.gov): up",
       "url": "https://www.foia.gov/",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -98,7 +98,7 @@
     {
       "text": "Feed claimreview (Schema.org ClaimReview): up",
       "url": "https://schema.org/ClaimReview",
-      "at": "2026-12-01",
+      "at": "2026-12-07",
       "kind": "other",
       "counter_url": null,
       "counter_at": null,
@@ -127,7 +127,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-12-01T10:21:52Z",
+    "at": "2026-12-07T02:58:46Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -135,7 +135,7 @@
     "entry_hash": null,
     "reason": "Lawful feed health sweep"
   },
-  "content_hash": "e5c2a087d2465b5d7eeeafb922f42ffd7dab0273e4c4f7489d8aee8f782167fe",
+  "content_hash": "e2e85db2e63ce356ad763659ebc7ed1b6455d0be4230c8b49be606d1a3091ab4",
   "moderation": {
     "auto_checks": [
       {
