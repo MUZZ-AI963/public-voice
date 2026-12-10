@@ -1,9 +1,9 @@
 {
   "schema": "public-voice-pack/v1",
   "product": "MUZZ Public Voice",
-  "id": "auto-europarl-2026-12-09",
+  "id": "auto-europarl-2026-12-10",
   "demo": false,
-  "title": "European Parliament public activity \u00b7 2026-12-09",
+  "title": "European Parliament public activity \u00b7 2026-12-10",
   "country": "EU",
   "door": "elected",
   "subjects": [
@@ -20,7 +20,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -29,7 +29,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -38,7 +38,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -47,7 +47,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -56,7 +56,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -65,7 +65,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -74,7 +74,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -83,7 +83,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -92,7 +92,7 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     },
     {
@@ -101,14 +101,14 @@
       "at": "2022-04-05",
       "kind": "hansard",
       "counter_url": "https://data.europarl.europa.eu/api/v2/speeches?format=application%2Fld%2Bjson&offset=0&limit=1",
-      "counter_at": "2026-12-09",
+      "counter_at": "2026-12-10",
       "screenshot_hash": null
     }
   ],
   "silence": [],
   "auth": {
     "status": "matches_source",
-    "spotlight": "Official EP Open Data speeches feed harvested 2026-12-09 \u2014 primary activity labels for people to check against press lines.",
+    "spotlight": "Official EP Open Data speeches feed harvested 2026-12-10 \u2014 primary activity labels for people to check against press lines.",
     "method": "ai_assisted_primary",
     "explain_ask": "Where a public line touches these EP topics, point to the matching primary record \u2014 or correct the line."
   },
@@ -129,7 +129,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-12-09T06:22:23Z",
+    "at": "2026-12-10T00:28:12Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -137,7 +137,7 @@
     "entry_hash": null,
     "reason": "Lawful auto-harvest of public parliamentary record"
   },
-  "content_hash": "12913c2c40498e6ed48defd6b918d37cf88b14a99feda20966bd4d162359a0b3",
+  "content_hash": "f7bb897b16562e606c7a5dfa7bce8e67c1e9145213ebbec14d042c63c557c112",
   "moderation": {
     "auto_checks": [
       {
