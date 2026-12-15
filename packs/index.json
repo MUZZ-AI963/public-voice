@@ -134,16 +134,6 @@
       "silence_days": null
     },
     {
-      "id": "auto-feed-health-20261125-1940",
-      "file": "auto-feed-health-20261125-1940.json",
-      "demo": false,
-      "title": "Lawful feed health \u00b7 2026-11-25",
-      "country": "OTHER",
-      "door": "other",
-      "auth_status": "awaiting_sources",
-      "silence_days": null
-    },
-    {
       "id": "auto-feed-health-20261126-0354",
       "file": "auto-feed-health-20261126-0354.json",
       "demo": false,
@@ -356,6 +346,16 @@
     {
       "id": "auto-feed-health-20261215-0712",
       "file": "auto-feed-health-20261215-0712.json",
+      "demo": false,
+      "title": "Lawful feed health \u00b7 2026-12-15",
+      "country": "OTHER",
+      "door": "other",
+      "auth_status": "awaiting_sources",
+      "silence_days": null
+    },
+    {
+      "id": "auto-feed-health-20261215-1554",
+      "file": "auto-feed-health-20261215-1554.json",
       "demo": false,
       "title": "Lawful feed health \u00b7 2026-12-15",
       "country": "OTHER",
