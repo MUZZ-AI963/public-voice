@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T04:36:34Z",
+  "at": "2026-12-16T09:41:40Z",
   "lawful": true,
   "lodged": false,
   "contacted": false,
@@ -64,7 +64,7 @@
       "url": "https://www.oaic.gov.au/",
       "ok": false,
       "status": null,
-      "error": "HTTP Error 403: Forbidden",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "id": "au-oaic-foi",
       "kind": "pathway",
       "name": "OAIC FOI rights",
@@ -151,7 +151,7 @@
     }
   ],
   "published": [
-    "auto-feed-health-20261216-0436",
+    "auto-feed-health-20261216-0941",
     "auto-europarl-2026-12-16"
   ],
   "index_count": 42,
