@@ -1,7 +1,7 @@
 {
   "schema": "public-voice-pack/v1",
   "product": "MUZZ Public Voice",
-  "id": "auto-feed-health-20261216-0436",
+  "id": "auto-feed-health-20261216-1943",
   "demo": false,
   "title": "Lawful feed health \u00b7 2026-12-16",
   "country": "OTHER",
@@ -127,7 +127,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-12-16T04:36:34Z",
+    "at": "2026-12-16T19:43:47Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -135,7 +135,7 @@
     "entry_hash": null,
     "reason": "Lawful feed health sweep"
   },
-  "content_hash": "b3a25afad6d36eb8adc1596dc1fbd9e92e8a2781a462845b6434c1a2bbdac0b7",
+  "content_hash": "6e0f2ae21649f265a502e0a8ff3208726dcbb0a149b2e09ae7aa5a20dabccf7d",
   "moderation": {
     "auto_checks": [
       {
