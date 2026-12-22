@@ -129,7 +129,7 @@
     "kind": "unsigned_export",
     "name": "Anonymous",
     "anonymous": true,
-    "at": "2026-12-22T02:59:10Z",
+    "at": "2026-12-22T17:19:51Z",
     "clock_source": "device",
     "approver_pub": null,
     "approval_sig": null,
@@ -137,7 +137,7 @@
     "entry_hash": null,
     "reason": "Lawful auto-harvest of public parliamentary record"
   },
-  "content_hash": "680075ab58fe10d54c0cf647ecbda0787d75620da9bcc232776e9f871467ea81",
+  "content_hash": "608810eb48aa50f5d1bc69bfffb8f18e35a1a874d19d68a57c64ec9706f919b0",
   "moderation": {
     "auto_checks": [
       {
