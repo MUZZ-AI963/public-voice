@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T01:55:15Z",
+  "at": "2026-12-28T20:28:40Z",
   "lawful": true,
   "lodged": false,
   "contacted": false,
@@ -44,8 +44,9 @@
     },
     {
       "url": "https://data.europarl.europa.eu/api/v2",
-      "ok": true,
-      "status": 200,
+      "ok": false,
+      "status": null,
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
       "id": "europarl-opendata",
       "kind": "parliament",
       "name": "European Parliament Open Data API v2",
@@ -53,9 +54,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/everypolitician/everypolitician-data/master/countries.json",
-      "ok": false,
-      "status": null,
-      "error": "HTTP Error 503: Backend.max_conn reached",
+      "ok": true,
+      "status": 200,
       "id": "everypolitician",
       "kind": "identity",
       "name": "EveryPolitician Popolo",
@@ -144,16 +144,15 @@
       "source": null
     },
     {
-      "date": "2026-12-28",
-      "ok": true,
-      "items": 12,
-      "error": null,
+      "date": null,
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
       "source": "europarl"
     }
   ],
   "published": [
-    "auto-feed-health-20261228-0155",
-    "auto-europarl-2026-12-28"
+    "auto-feed-health-20261228-2028"
   ],
   "index_count": 42,
   "right_places": [
