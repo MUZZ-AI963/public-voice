@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T17:24:10Z",
+  "at": "2026-12-31T02:07:15Z",
   "lawful": true,
   "lodged": false,
   "contacted": false,
@@ -102,6 +102,13 @@
   ],
   "hansard_days": [
     {
+      "date": "2026-12-31",
+      "ok": true,
+      "items": 0,
+      "error": null,
+      "source": null
+    },
+    {
       "date": "2026-12-30",
       "ok": true,
       "items": 0,
@@ -137,13 +144,6 @@
       "source": null
     },
     {
-      "date": "2026-12-25",
-      "ok": true,
-      "items": 0,
-      "error": null,
-      "source": null
-    },
-    {
       "date": null,
       "ok": false,
       "items": 0,
@@ -152,7 +152,7 @@
     }
   ],
   "published": [
-    "auto-feed-health-20261230-1724"
+    "auto-feed-health-20261231-0207"
   ],
   "index_count": 42,
   "right_places": [
